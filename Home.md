@@ -10,7 +10,7 @@ Workshops are available regularly, sign up at [evo.ist](http://evo.ist).
 # GENERATIVE TOOLS
 ## Text to Text/Writing
 * [Copy.ai](https://app.copy.ai/)
-* [ChatGPT](https://chat.openai.com/)
+* [ChatGPT](https://chat.openai.com/)  & [OpenAI Cookbook](https://github.com/openai/openai-cookbook)
 * HeyFriday
 * Jasper.ai
 * Canva's Magic Write
@@ -61,5 +61,7 @@ https://peterkaminski.wiki/face_forward_v1
 https://www.flickr.com/photos/pixelthesia/sets/72177720305544773
 
 [Extracting Training Data from Diffusion Models](https://arxiv.org/abs/2301.13188?fbclid=IwAR3ob6e2YSPqc_aGO3If-OvtP5BPeX2eBRke24cBrgT3s-hppfypsMWMkTE)
+
+ChatGPT4 is coming: https://albertoromgar.medium.com/chatgpt-gpt-4-and-more-generative-ai-news-17e0b114a96c  (also Pro version just announced)
 
 
