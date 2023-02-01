@@ -3,8 +3,9 @@ Welcome to the Promptcraft wiki!
 This is a resource guide to accompany the Promptcraft Guidebook with links to consider in your experiments and tests.
 
 Promptcraft book :books: 
-https://a.co/d/9ELV9X9
+[Kindle eBook (coming soon in paperback)](https://a.co/d/9ELV9X9)
 (Please note that while this is not a traditional business writing or technical writing book, Amazon considers it in that category related to generative media and writing language for generative tools).
+Realitycraft discussion group on Facebook/Meta: [Realitycraft Group](https://www.facebook.com/groups/566072145339902/)
 
 # GENERATIVE TOOLS
 ## Text to Text/Writing
@@ -14,8 +15,32 @@ https://a.co/d/9ELV9X9
 * UIs of Stable Diffusion
 * Mann-E
 * DALL-E
+## Text to Worldbuilding
+* Simulacra.io
+* Meta/Horizons
+* HTC (TBD)
+* Hyperfy and Open Metaverse testing zones
+## Text to 3D Generation/Game Assets 
+* Scenario.gg (train models to make game assets)
+* Lumalabs.ai
+* Get3D by NVIDIA
+## Text to Video Generation
+* AugXLabs.com and Augie
+* NVIDIA
+* Meta
+## Text Prompting Other Media
+* Fermat (whiteboards, similar to Miro)
+* Nolej (mindmaps)
+* 
 
-# ORGANIZING TOOLS
+# ORGANIZING EXTENSIONS & CAPACITY-BUILDING TOOLS
+* Prompterguide.com
+* Topaz upscaling tools
+* Runway.ml upscaling, outpainting++
+* Canva  (Magic Write, Text to Image)
+* Notion.ai
+* Adobe + Behance
+* Microsoft Office and Teams TBD
 
 # RESEARCH LINKS
 
