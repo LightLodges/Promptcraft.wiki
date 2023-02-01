@@ -66,6 +66,8 @@ ChatGPT4 is coming: https://albertoromgar.medium.com/chatgpt-gpt-4-and-more-gene
 
 https://www.quantamagazine.org/machines-learn-better-if-we-teach-them-the-basics-20230201/?fbclid=IwAR3kOM_gbHspG9CR4-NaTDVYFSYpPD7o-dj-2A9Yd-KnnjOhPW-cNyzFuJc
 
+Alan Smithson, practical guide to AI in the metaverse: https://alan-smithson.medium.com/practical-guide-to-ai-in-the-metaverse-583020bbe61f
+
 
 
 
