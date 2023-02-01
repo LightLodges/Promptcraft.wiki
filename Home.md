@@ -11,6 +11,10 @@ Realitycraft discussion group on Facebook/Meta: [Realitycraft Group](https://www
 # GENERATIVE TOOLS
 ## Text to Text/Writing
 * [Copy.ai](https://app.copy.ai/)
+* ChatGPT
+* HeyFriday
+* Jasper.ai
+* Canva's Magic Write
 ## Text to Image/IMGtoIMG
 * Midjourney.com
 * UIs of Stable Diffusion
@@ -56,3 +60,7 @@ https://www.iftf.org/insights/how-to-use-chatgpt-for-strategic-foresight-limitat
 Pete Kaminski: "Face Forward v1 is a small project to briefly assess how good current versions of Stable Diffusion and wavymulder's Analog Diffusion model are at synthesizing portraits of human faces."
 https://peterkaminski.wiki/face_forward_v1
 https://www.flickr.com/photos/pixelthesia/sets/72177720305544773
+
+[Extracting Training Data from Diffusion Models](https://arxiv.org/abs/2301.13188?fbclid=IwAR3ob6e2YSPqc_aGO3If-OvtP5BPeX2eBRke24cBrgT3s-hppfypsMWMkTE)
+
+
