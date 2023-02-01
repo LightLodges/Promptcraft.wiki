@@ -64,4 +64,8 @@ https://www.flickr.com/photos/pixelthesia/sets/72177720305544773
 
 ChatGPT4 is coming: https://albertoromgar.medium.com/chatgpt-gpt-4-and-more-generative-ai-news-17e0b114a96c  (also Pro version just announced)
 
+https://www.quantamagazine.org/machines-learn-better-if-we-teach-them-the-basics-20230201/?fbclid=IwAR3kOM_gbHspG9CR4-NaTDVYFSYpPD7o-dj-2A9Yd-KnnjOhPW-cNyzFuJc
+
+
+
 
