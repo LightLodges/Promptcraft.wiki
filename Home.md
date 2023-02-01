@@ -1,17 +1,16 @@
-Welcome to the Promptcraft wiki!
-
-This is a resource guide to accompany the Promptcraft Guidebook with links to consider in your experiments and tests.
+Welcome to the Promptcraft wiki! This is a entry-level resource guide to accompany the Promptcraft Guidebook with links to consider in your experiments and tests. This is not designed as a starting place for testing new tools, workflows and methods.
 
 Promptcraft book :books: 
 [Kindle eBook (coming soon in paperback)](https://a.co/d/9ELV9X9)
 (Please note that this is an informal guide, not a traditional business writing or technical writing book, Amazon considers it in the technical writing category related to generative media and writing language for generative tools but this is a casual book for all ages/readers).
 
 Realitycraft discussion group on Facebook/Meta: [Realitycraft Group](https://www.facebook.com/groups/566072145339902/)
+Workshops are available regularly, sign up at [evo.ist](http://evo.ist).
 
 # GENERATIVE TOOLS
 ## Text to Text/Writing
 * [Copy.ai](https://app.copy.ai/)
-* ChatGPT
+* [ChatGPT](https://chat.openai.com/)
 * HeyFriday
 * Jasper.ai
 * Canva's Magic Write
