@@ -17,6 +17,7 @@ Workshops are available regularly, sign up at [evo.ist](http://evo.ist).
 ## Text to Image/IMGtoIMG
 * Midjourney.com
 * UIs of Stable Diffusion
+* [Diffusers for Apple](https://apps.apple.com/app/diffusers/id1666309574)
 * SD2: Dreamstudio
 * SD2: Invoke.AI
 * SD2: Automatic1111
