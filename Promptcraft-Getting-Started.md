@@ -53,6 +53,11 @@ Workshops are available regularly, sign up at [evo.ist](http://evo.ist).
 * Adobe + Behance
 * Microsoft Office and Teams TBD
 
+# OPEN SOURCE WORKFLOWS & COMMUNITIES
+* [Hugging Face](https://huggingface.co/)
+* [Searching Github](https://github.com/search?q=generative) = Generative = 19K+ repos
+
+
 # RESEARCH LINKS
 
 https://www.iftf.org/insights/how-to-use-chatgpt-for-strategic-foresight-limitations-possibilities-and-workarounds/
